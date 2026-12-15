@@ -31,7 +31,8 @@ sql/01_schema.sql       player_stats table + player_totals view
 sql/02_load.sql         loads both CSVs into player_stats
 sql/03_analysis.sql     10 analysis questions
 results/                output of the analysis
-reports/                Word report of the season leaders, and a Power BI dashboard
+reports/                Word report of the season leaders and the original Power BI file
+reports/powerbi/        Power BI dashboard (project format, opens in Power BI Desktop)
 ```
 
 ### Data cleaning
@@ -45,6 +46,20 @@ reports/                Word report of the season leaders, and a Power BI dashbo
 - **Qualified player:** played at least 51 of the 72 regular-season games (70%), the same rule ESPN uses for its leaderboards.
 - **True shooting % (TS%):** points ÷ (2 × (field goal attempts + 0.44 × free throw attempts)). It measures scoring efficiency across twos, threes and free throws together.
 - **Season totals** are estimated as per-game average × games played. ESPN rounds averages to one decimal, so a total can be off by a few points.
+
+## Power BI dashboard
+
+`reports/powerbi/NBA 2020-21 Dashboard.pbip` is a five-page dashboard:
+
+| Page | What it shows |
+|---|---|
+| Regular season leaders | Summary cards and top 10 in points, rebounds, assists, steals, blocks and PER |
+| Playoff leaders | The same for the playoffs, with total playoff points in place of PER |
+| Shooting | FG%, 3P% and FT% leaders (with minimum attempts), true shooting %, and a scoring volume vs efficiency scatter |
+| Regular season vs playoffs | Top playoff scorers next to their regular-season averages, the biggest playoff scoring increases, and a table of every player in both |
+| All-around and positions | Double-doubles, triple-doubles, turnovers, and averages by position |
+
+The cleaned data is embedded in the file, so it needs no setup. Open the `.pbip` file in Power BI Desktop and select **Refresh** once to load the data.
 
 ## Run it yourself
 
