@@ -1,0 +1,139 @@
+== Q1. Season overview
+  season_type   | players | avg_games | avg_minutes | avg_points 
+----------------+---------+-----------+-------------+------------
+ Regular season |     534 |      43.1 |        20.0 |        9.0
+ Playoffs       |      57 |      14.3 |        32.5 |       18.2
+
+== Q2. Regular-season scoring leaders (qualified: 51+ games)
+        player         | team | games | ppg  | total_points | ts_pct 
+-----------------------+------+-------+------+--------------+--------
+ Stephen Curry         | GS   |    63 | 32.0 |         2016 |   65.4
+ Bradley Beal          | WSH  |    60 | 31.3 |         1878 |   59.3
+ Damian Lillard        | POR  |    67 | 28.8 |         1930 |   62.4
+ Joel Embiid           | PHI  |    51 | 28.5 |         1454 |   63.9
+ Giannis Antetokounmpo | MIL  |    61 | 28.1 |         1714 |   63.3
+ Luka Doncic           | DAL  |    66 | 27.7 |         1828 |   58.6
+ Zach LaVine           | CHI  |    58 | 27.4 |         1589 |   63.3
+ Zion Williamson       | NO   |    61 | 27.0 |         1647 |   64.8
+ Kyrie Irving          | BKN  |    54 | 26.9 |         1453 |   61.5
+ Jayson Tatum          | BOS  |    64 | 26.4 |         1690 |   57.6
+
+== Q3. Most efficient high-volume scorers: best TS% among 20+ ppg (qualified)
+        player         | team | ppg  | fg_pct | three_pct | ft_pct | ts_pct 
+-----------------------+------+------+--------+-----------+--------+--------
+ Stephen Curry         | GS   | 32.0 |   48.2 |      42.1 |   91.6 |   65.4
+ Zion Williamson       | NO   | 27.0 |   61.1 |      29.4 |   69.8 |   64.8
+ Nikola Jokic          | DEN  | 26.4 |   56.6 |      38.8 |   86.8 |   64.6
+ Joel Embiid           | PHI  | 28.5 |   51.3 |      37.7 |   85.9 |   63.9
+ Zach LaVine           | CHI  | 27.4 |   50.7 |      41.9 |   84.9 |   63.3
+ Giannis Antetokounmpo | MIL  | 28.1 |   56.9 |      30.3 |   68.5 |   63.3
+ Damian Lillard        | POR  | 28.8 |   45.1 |      39.1 |   92.8 |   62.4
+ Kawhi Leonard         | LAC  | 24.8 |   51.2 |      39.8 |   88.5 |   62.0
+ Kyrie Irving          | BKN  | 26.9 |   50.6 |      40.2 |   92.2 |   61.5
+ Jimmy Butler          | MIA  | 21.5 |   49.7 |      24.5 |   86.3 |   60.7
+
+== Q4. Best three-point shooters: most made per game, with accuracy (qualified)
+      player      | team | threes_per_game | attempts_per_game | three_pct | total_threes 
+------------------+------+-----------------+-------------------+-----------+--------------
+ Stephen Curry    | GS   |             5.3 |              12.7 |      42.1 |          334
+ Damian Lillard   | POR  |             4.1 |              10.5 |      39.1 |          275
+ Buddy Hield      | SAC  |             4.0 |              10.2 |      39.1 |          284
+ Duncan Robinson  | MIA  |             3.5 |               8.5 |      40.8 |          252
+ Zach LaVine      | CHI  |             3.4 |               8.2 |      41.9 |          197
+ Donovan Mitchell | UTAH |             3.4 |               8.7 |      38.6 |          180
+ Devonte' Graham  | CHA  |             3.3 |               8.7 |      37.5 |          182
+ Fred VanVleet    | TOR  |             3.3 |               9.2 |      36.6 |          172
+ Paul George      | LAC  |             3.2 |               7.7 |      41.1 |          173
+ Terry Rozier     | CHA  |             3.2 |               8.3 |      38.9 |          221
+
+== Q5. All-around players: most triple-doubles and double-doubles
+        player         |  team   | games | triple_doubles | double_doubles | ppg  | rpg  | apg  
+-----------------------+---------+-------+----------------+----------------+------+------+------
+ Russell Westbrook     | WSH     |    65 |             38 |             59 | 22.2 | 11.5 | 11.7
+ Nikola Jokic          | DEN     |    72 |             16 |             60 | 26.4 | 10.8 |  8.3
+ James Harden          | BKN/HOU |    44 |             12 |             32 | 24.6 |  7.9 | 10.8
+ Luka Doncic           | DAL     |    66 |             11 |             26 | 27.7 |  8.0 |  8.6
+ Domantas Sabonis      | IND     |    62 |              9 |             48 | 20.3 | 12.0 |  6.7
+ Giannis Antetokounmpo | MIL     |    61 |              7 |             41 | 28.1 | 11.0 |  5.9
+ Julius Randle         | NY      |    71 |              6 |             41 | 24.1 | 10.2 |  6.0
+ Draymond Green        | GS      |    63 |              6 |             17 |  7.0 |  7.1 |  8.9
+ LeBron James          | LAL     |    45 |              5 |             18 | 25.0 |  7.7 |  7.8
+ Jimmy Butler          | MIA     |    52 |              4 |             17 | 21.5 |  6.9 |  7.1
+
+== Q6. Leading scorer on every team (players who stayed with one team, 40+ games)
+ team |        player         | position | games | ppg  
+------+-----------------------+----------+-------+------
+ GS   | Stephen Curry         | PG       |    63 | 32.0
+ WSH  | Bradley Beal          | SG       |    60 | 31.3
+ POR  | Damian Lillard        | PG       |    67 | 28.8
+ PHI  | Joel Embiid           | C        |    51 | 28.5
+ MIL  | Giannis Antetokounmpo | PF       |    61 | 28.1
+ DAL  | Luka Doncic           | PG       |    66 | 27.7
+ CHI  | Zach LaVine           | SG       |    58 | 27.4
+ NO   | Zion Williamson       | PF       |    61 | 27.0
+ BKN  | Kyrie Irving          | PG       |    54 | 26.9
+ BOS  | Jayson Tatum          | SF       |    64 | 26.4
+ DEN  | Nikola Jokic          | C        |    72 | 26.4
+ UTAH | Donovan Mitchell      | SG       |    53 | 26.4
+ PHX  | Devin Booker          | SG       |    67 | 25.6
+ ATL  | Trae Young            | PG       |    63 | 25.3
+ SAC  | De'Aaron Fox          | PG       |    58 | 25.2
+ LAL  | LeBron James          | SF       |    45 | 25.0
+ LAC  | Kawhi Leonard         | SF       |    52 | 24.8
+ MIN  | Karl-Anthony Towns    | C        |    50 | 24.8
+ CLE  | Collin Sexton         | PG       |    60 | 24.3
+ NY   | Julius Randle         | PF       |    71 | 24.1
+ DET  | Jerami Grant          | SF       |    54 | 22.3
+ SA   | DeMar DeRozan         | SF       |    61 | 21.6
+ MIA  | Jimmy Butler          | SF       |    52 | 21.5
+ TOR  | Pascal Siakam         | PF       |    56 | 21.4
+ IND  | Malcolm Brogdon       | PG       |    56 | 21.2
+ HOU  | Christian Wood        | C        |    41 | 21.0
+ CHA  | Terry Rozier          | SG       |    69 | 20.4
+ MEM  | Ja Morant             | PG       |    63 | 19.1
+ ORL  | Terrence Ross         | SG       |    46 | 15.6
+ OKC  | Luguentz Dort         | SF       |    52 | 14.0
+
+== Q7. What each position does: averages for rotation players (20+ minutes, 40+ games)
+ position | players | ppg  | rpg | apg | bpg  | threes_attempted | fg_pct 
+----------+---------+------+-----+-----+------+------------------+--------
+ PG       |      46 | 16.1 | 4.0 | 5.4 | 0.29 |              5.1 |   44.8
+ SG       |      49 | 14.3 | 3.8 | 3.1 | 0.38 |              5.3 |   44.2
+ SF       |      49 | 13.8 | 4.5 | 2.5 | 0.44 |              4.7 |   46.3
+ PF       |      36 | 12.7 | 5.9 | 2.6 | 0.67 |              3.6 |   46.5
+ C        |      35 | 13.1 | 8.7 | 1.9 | 1.19 |              1.5 |   56.8
+
+== Q8. Playoff scoring leaders (estimated totals)
+        player         | team | games | ppg  | total_points | ts_pct 
+-----------------------+------+-------+------+--------------+--------
+ Giannis Antetokounmpo | MIL  |    21 | 30.2 |          634 |   59.9
+ Devin Booker          | PHX  |    22 | 27.3 |          601 |   55.8
+ Khris Middleton       | MIL  |    23 | 23.6 |          543 |   54.8
+ Paul George           | LAC  |    19 | 26.9 |          511 |   57.8
+ Trae Young            | ATL  |    16 | 28.8 |          461 |   55.2
+ Kevin Durant          | BKN  |    12 | 34.3 |          412 |   63.1
+ Jrue Holiday          | MIL  |    23 | 17.3 |          398 |   48.2
+ Chris Paul            | PHX  |    20 | 19.2 |          384 |   58.4
+ Deandre Ayton         | PHX  |    22 | 15.8 |          348 |   67.8
+ Reggie Jackson        | LAC  |    19 | 17.8 |          338 |   62.4
+
+== Q9. Who stepped up in the playoffs? Change in points per game (5+ playoff games)
+ direction |     player     | team | regular_ppg | playoff_ppg | change | regular_ts | playoff_ts 
+-----------+----------------+------+-------------+-------------+--------+------------+------------
+ Rose      | Ja Morant      | MEM  |        19.1 |        30.2 |   11.1 |       53.7 |       57.8
+ Rose      | Dillon Brooks  | MEM  |        17.2 |        25.8 |    8.6 |       51.6 |       59.5
+ Rose      | Luka Doncic    | DAL  |        27.7 |        35.7 |    8.0 |       58.6 |       57.2
+ Rose      | Kevin Durant   | BKN  |        26.9 |        34.3 |    7.4 |       66.6 |       63.1
+ Rose      | Reggie Jackson | LAC  |        10.7 |        17.8 |    7.1 |       58.0 |       62.4
+ Fell      | Clint Capela   | ATL  |        15.2 |        10.1 |   -5.1 |       60.4 |       58.9
+ Fell      | James Harden   | BKN  |        24.6 |        20.2 |   -4.4 |       61.8 |       67.2
+ Fell      | Kyrie Irving   | BKN  |        26.9 |        22.7 |   -4.2 |       61.5 |       58.3
+ Fell      | John Collins   | ATL  |        17.6 |        13.9 |   -3.7 |       64.7 |       63.3
+ Fell      | Lou Williams   | ATL  |        11.3 |         7.7 |   -3.6 |       51.6 |       57.0
+
+== Q10. Look up one player (change the name to look up someone else)
+  season_type   | team | position | games | minutes | points | rebounds | assists | fg_pct | three_pct | ft_pct |  per  
+----------------+------+----------+-------+---------+--------+----------+---------+--------+-----------+--------+-------
+ Regular season | MIL  | PF       |    61 |    33.0 |   28.1 |     11.0 |     5.9 |   56.9 |      30.3 |   68.5 | 29.24
+ Playoffs       | MIL  | PF       |    21 |    38.1 |   30.2 |     12.8 |     5.1 |   56.9 |      18.6 |   58.7 |      
+
