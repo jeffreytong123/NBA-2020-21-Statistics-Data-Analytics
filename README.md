@@ -31,7 +31,7 @@ sql/01_schema.sql       player_stats table + player_totals view
 sql/02_load.sql         loads both CSVs into player_stats
 sql/03_analysis.sql     10 analysis questions
 results/                output of the analysis
-reports/                earlier Power BI dashboard and Word write-up
+reports/                Word report of the season leaders, and a Power BI dashboard
 ```
 
 ### Data cleaning
